@@ -53,6 +53,7 @@ export const fallbackSkills = [
 export const profile = {
   name: 'Thiruvenkatam M',
   title: 'Full Stack Developer',
+  phone: '+91 6374404819',
   tagline: 'Building scalable web apps with clean code and modern tech',
   about: `I'm a full stack developer passionate about turning ideas into production-ready applications. I specialize in the MERN stack and love architecting systems that are both performant and maintainable.
 

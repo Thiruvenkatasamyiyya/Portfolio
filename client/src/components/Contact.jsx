@@ -19,7 +19,7 @@ export default function Contact() {
     e.preventDefault();
     setStatus('loading');
     setErrorMsg('');
-
+    
     try {
       await sendContact(form);
       setStatus('success');

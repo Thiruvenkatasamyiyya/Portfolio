@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://portfolio-c6se.onrender.com/api',
   timeout: 8000,
 });
 
@@ -22,6 +22,11 @@ export const fetchSkills = async () => {
 
 export const sendContact = async (formData) => {
   const { data } = await api.post('/contact', formData);
+  return data;
+};
+
+export const getContact = async () => {
+  const { data } = await api.get('/contact');
   return data;
 };
 

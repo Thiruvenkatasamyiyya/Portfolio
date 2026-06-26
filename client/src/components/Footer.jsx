@@ -24,7 +24,8 @@ export default function Footer() {
               <FiCode className="text-accent" />
               <h3 className="font-mono text-lg text-slate-white">{profile.name}</h3>
             </div>
-            <p className="font-mono text-sm text-slate-muted">{profile.title}</p>
+            <p className="font-mono text-sm text-slate-muted mb-2">{profile.title}</p>
+            <p className="font-mono text-sm text-slate-muted">{profile.phone}</p>
           </motion.div>
 
           <motion.div
