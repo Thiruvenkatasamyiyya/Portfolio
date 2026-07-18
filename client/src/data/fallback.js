@@ -1,7 +1,7 @@
 // Use 'local' to show data from this file (edit here for UI changes)
+import ammecFeeb from "../../public/image.png"
 // Use 'api' to load projects/skills from MongoDB instead
 export const DATA_SOURCE = 'local';
-
 export const fallbackProjects = [
   {
     _id: '1',
@@ -25,17 +25,17 @@ export const fallbackProjects = [
     githubUrl: 'https://github.com/Thiruvenkatasamyiyya/AirlineReservationSystem',
     featured: true,
   },
-  // {
-  //   _id: '3',
-  //   title: 'TaskFlow MERN',
-  //   description:
-  //     'Collaborative task management app with drag-and-drop boards, real-time updates via Socket.io, and team workspaces.',
-  //   image: 'https://images.unsplash.com/photo-1618477388954-7859c64f7674?w=800&q=80',
-  //   techStack: ['MERN', 'Socket.io', 'Tailwind'],
-  //   liveUrl: '#',
-  //   githubUrl: '#',
-  //   featured: true,
-  // },
+  {
+    _id: '3',
+    title: 'AAMEC Feedback System',
+    description:
+      'AAMEC Feedback System is a web application that allows users to submit feedback for the AAMEC Courses. Using Electron.js to create a desktop application.',
+    image: ammecFeeb,
+    techStack: ['React', 'Node.js', 'MongoDB', 'Express','Electron.js'],
+    // liveUrl: 'https://aamecfeedback.netlify.app/',
+    githubUrl: 'https://github.com/karthinarine03/aamec-feedback/releases/tag/test',
+    featured: true,
+  },
 ];
 
 export const fallbackSkills = [
